@@ -1,6 +1,6 @@
 #### IMPORTANT! [This article was originally written by Richard Lord.](https://www.richardlord.net/blog/ecs/what-is-an-entity-framework.html)
 #### Version below contains examples updated to typescript syntax.
-Posted on 19 January 2012
+_Posted on 19 January 2012_
 
 Last week I released Ash, an entity component system framework for Actionscript 
 game development, and a number of people have asked me the question "What is an 
