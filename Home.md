@@ -8,10 +8,8 @@
 
 [intro]: http://www.richardlord.net/blog/ecs/introducing-ash.html
 [what]: http://www.richardlord.net/blog/ecs/what-is-an-entity-framework.html
-[what-ts]: ./What-is-an-Entity-Component-System-architecture-for-game-development%3F.md
 [why]: http://www.richardlord.net/blog/ecs/why-use-an-entity-framework.html
+[fsm]: https://www.richardlord.net/blog/ecs/finite-state-machines-with-ash.html
 
 ## Articles with examples updated to Typescript.
-- [What is an entity framework for game development. (typescript examples version)][what-ts]
-
-[fsm]: https://www.richardlord.net/blog/ecs/finite-state-machines-with-ash.html
+- [[What is an entity framework for game development. (typescript examples version)|What-is-an-Entity-Component-System-architecture-for-game-development%3F]]
