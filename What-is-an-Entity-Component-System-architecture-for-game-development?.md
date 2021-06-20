@@ -353,9 +353,9 @@ Renderable.
 ```typescript
 class InvisibleMoveable implements IMoveable {
   public position:Point;
-  public rotation:Number;
+  public rotation:number;
   public velocity:Point;
-  public angularVelocity:Number;
+  public angularVelocity:number;
 
   public move(time:number):void {
     this.position.x += this.velocity.x * time;
